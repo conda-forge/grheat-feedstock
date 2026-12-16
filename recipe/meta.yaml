@@ -1,13 +1,13 @@
 {% set name = "grheat" %}
-{% set version = "0.5.1" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/grheat-{{ version }}.tar.gz
-  sha256: 43a881c3cc1076957324a2e3ee0b1a659cc48992ca4bbcce3e6c4934695bc1ef
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/grheat-{{ version }}.tar.gz
+  sha256: 2978e0cb6bbdaef8be0af3eb02941e2b8155d276fa2418acbb9c5fb4d6757004
 
 build:
   noarch: python
